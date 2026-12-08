@@ -1,0 +1,14 @@
+{
+  "name": "promvet-marketplace",
+  "description": "Marketplace for promvet, which finds Prometheus client_golang metrics in Go code that panic at run time or never reach /metrics.",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "promvet",
+      "source": "./plugin",
+      "description": "Find Prometheus client_golang metrics in Go code that panic at run time (wrong label count, reserved labels, duplicate registration) or never reach /metrics (never registered, never set)."
+    }
+  ]
+}
